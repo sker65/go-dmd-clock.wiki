@@ -6,6 +6,9 @@ Was braucht man alles?
 * Netzteil: 5V min. 7A
 * 2 Led Matrix Display Module Rot oder Rot/Grün mit HUB08 Anschluss
 
+![](https://raw.githubusercontent.com/sker65/go-dmd-clock/master/doc/mega.png)
+Bild1: Shield
+
 # Stromversorgung
 Die LED Panels ziehen vergleichsweise viel Strom, d.h. sie müssen immer separat über die „dicken“ roten und schwarzen Kabel angeschlossen werden.
 
@@ -44,13 +47,19 @@ Diese Belegung ist hinten am Display auf der Platine auch abgedruckt. Ausserdem 
 
 Aber im Grossen und Ganzen sieht man dass es passt.
 
+![eingang](https://raw.githubusercontent.com/sker65/go-dmd-clock/master/doc/eingang.jpg)
+
 Bild 3: Eingangssteckerleiste
 
 Bei den Flachbandkabeln wird der Anschluss 1 immer durch eine rote Ader und einen kleinen Pfeil am Stecker symbolisiert.
 
 Also bitte drauf achten, dass die Stecker richtig herum drauf gesteckt werden.
 
+![Panels](https://raw.githubusercontent.com/sker65/go-dmd-clock/master/doc/panel.jpg)
+
 Bild 4: Zwei zusammengebaute Panels von hinten
+
+![Kabel](https://raw.githubusercontent.com/sker65/go-dmd-clock/master/doc/kabel.jpg)
 
 Bild 5: Datenkabel mit Stecker
 
@@ -58,6 +67,7 @@ Bild 5: Datenkabel mit Stecker
 
 Das Konfigurations-Tool ist in Java geschrieben und dient dazu die Daten, die auf der SD Karte vorhanden sein müssen, zu verändern oder zu erzeugen.
 
+![Tool](https://raw.githubusercontent.com/sker65/go-dmd-clock/master/doc/tool.png)
 Bild 6: Konfigurations-Tool
 
 ## Installation

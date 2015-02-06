@@ -35,7 +35,9 @@ Die Stromversorgung der Displaypanel muss anschlossen werden. Beide Displays mü
 
 # Steckerbelegung
 Der Stecker ist eine zweireihige Buchsen- bzw. Postenleiste mit 16 Kontakten. Die Belegung ist:
+
 ![Steckerbelegung](https://raw.githubusercontent.com/sker65/go-dmd-clock/master/doc/steckerbelegung.png)
+
 Bild 2: Anschlussbelegung
 
 Diese Belegung ist hinten am Display auf der Platine auch abgedruckt. Ausserdem ist der Eingang mit „IN“ bezeichnet. OE = Output Enable heisst manchmal auch nur EN = Enable, LAT = Latch heisst manchmal nur L und schliesslich heisst CLK = Clock manchmal auch Strobe = S.
